@@ -91,8 +91,8 @@ Surveys of LegalQuants members show that two general-purpose AI tools dominate w
 - **Approval date:** 2026-11-15
 - **Approval basis and confirmation:** The notes were taken up as the first agenda item at the 2026-11-15 call. Houfu Ang confirmed the notes; Julian Bryant, also present, raised no correction or objection. No objections had been raised on the circulation post as of 2026-11-15. Approval was recorded on that basis one day before the internal objection deadline, rather than by the no-objection process at its expiry; a later objection is handled under the correction process in the [meetings README](../README.md#review-and-publication-process). Approval by all attendees confirmed by Joel Kaufmann.
 - **Attendee-list publication review:** Confirmed by Houfu Ang at the 2026-11-15 call; no objection from Julian Bryant; recorded by Joel Kaufmann on 2026-11-15.
-- **GitHub publication (merged):** Pending merge
-- **Objection-window close (prior rule):** Merge date + 7 days.
-- **Status:** Approved for publication — open for public objections for seven days after merge.
+- **GitHub publication (merged):** 2026-11-15 (lq-ai-community PR #10)
+- **Objection-window close (prior rule):** 2026-11-22 (merge date + 7 days).
+- **Status:** Published 2026-11-15; public objection window runs through 2026-11-22.
 
 These notes summarize the Zoom transcript of the call; statements about release status, contribution patterns in other projects, survey results, and timing reflect participants' reports and were not independently verified. Corrections after publication are added as dated entries.
