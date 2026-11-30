@@ -100,8 +100,8 @@ An agenda item on core-versus-Labs maintainer capacity was listed for discussion
 - **Approval date:** 2026-11-22
 - **Approval basis and confirmation:** No objections were raised on the circulation post during the review window, and the notes were taken up at the 2026-11-22 call. Houfu Ang and Julian Bryant confirmed the notes; Horatiu Druma raised no correction or objection, which is treated as assent under the no-objection process. Approval was recorded on that basis on 2026-11-22, shortly before the 08:38 internal objection deadline, rather than solely by the no-objection process at its expiry; a later objection is handled under the correction process in the [meetings README](../README.md#review-and-publication-process). Approval by all attendees confirmed by Joel Kaufmann.
 - **Attendee-list publication review:** Confirmed by Houfu Ang and Julian Bryant at the 2026-11-22 call; no objection from Horatiu Druma; recorded by Joel Kaufmann on 2026-11-22.
-- **GitHub publication (merged):** Pending merge
-- **Objection-window close (prior rule):** Merge date + 7 days.
-- **Status:** Approved for publication — open for public objections for seven days after merge.
+- **GitHub publication (merged):** 2026-11-29 (lq-ai-community PR #12)
+- **Objection-window close (prior rule):** 2026-12-06 (merge date + 7 days).
+- **Status:** Published 2026-11-29; public objection window runs through 2026-12-06.
 
 These notes summarize the Zoom transcript of the call; statements about release status, timing, and the state of contributions reflect participants' reports and were not independently verified. Corrections after publication are added as dated entries.

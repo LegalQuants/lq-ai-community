@@ -71,8 +71,8 @@ The item was described as notable because it comes from an outside contributor w
 - **Approval date:** 2026-11-29
 - **Approval basis and confirmation:** No objections had been raised on the circulation post as of 2026-11-29. Houfu Ang and Joel Kaufmann, the call's two attendees, approved the notes on 2026-11-29. Approval was recorded on that basis on 2026-11-29, shortly before the 09:20 internal objection deadline, rather than solely by the no-objection process at its expiry; a later objection is handled under the correction process in the [meetings README](../README.md#review-and-publication-process). Approval by all attendees confirmed by Joel Kaufmann.
 - **Attendee-list publication review:** Approved by Houfu Ang and Joel Kaufmann; recorded by Joel Kaufmann on 2026-11-29.
-- **GitHub publication (merged):** Pending merge
-- **Objection-window close (prior rule):** Merge date + 7 days.
-- **Status:** Approved for publication — open for public objections for seven days after merge.
+- **GitHub publication (merged):** 2026-11-29 (lq-ai-community PR #13)
+- **Objection-window close (prior rule):** 2026-12-06 (merge date + 7 days).
+- **Status:** Published 2026-11-29; public objection window runs through 2026-12-06.
 
 These notes summarize the Zoom transcript of the call; statements about feedback received, contributor activity, and timing reflect participants' reports and were not independently verified. Corrections after publication are added as dated entries.
