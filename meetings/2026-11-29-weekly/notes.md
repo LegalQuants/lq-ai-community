@@ -64,8 +64,8 @@ The issue, which had been discussed at an earlier call, was revisited. It was ob
 - **Approval date:** 2026-11-30
 - **Approval basis and confirmation:** No objections had been raised on the circulation post as of 2026-11-30. Houfu Ang and Joel Kaufmann, the call's two attendees, approved the notes. Approval was recorded on that basis on 2026-11-30, before the 2026-12-06 internal objection deadline, rather than by the no-objection process at its expiry; committee members who did not attend may still raise corrections or objections, and a later objection is handled under the correction process in the [meetings README](../README.md#review-and-publication-process). Approval by all attendees confirmed by Joel Kaufmann.
 - **Attendee-list publication review:** Approved by Houfu Ang and Joel Kaufmann; recorded by Joel Kaufmann on 2026-11-30.
-- **GitHub publication (merged):** Pending merge
-- **Objection-window close (prior rule):** Merge date + 7 days.
-- **Status:** Approved for publication — open for public objections for seven days after merge.
+- **GitHub publication (merged):** 2026-12-01 ([lq-ai-community PR #14](https://github.com/LegalQuants/lq-ai-community/pull/14))
+- **Objection-window close (prior rule):** 2026-12-08 (merge date + 7 days).
+- **Status:** Published 2026-12-01. The public objection window ran through 2026-12-08.
 
 These notes summarize the Zoom transcript of the call; statements about release status, contributor activity, and the state of third-party integrations reflect participants' reports and were not independently verified. Corrections after publication are added as dated entries.
