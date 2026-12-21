@@ -11,10 +11,29 @@ published discussions, recorded decisions, and links to the work shaping the pro
 |---|---|
 | [Meeting notes](meetings/) | Read approved public committee meeting records |
 | [Decision log](decisions/) | Follow recorded decisions and their supporting artifacts |
+| [Community Report videos](#community-report-videos) | See when the next project updates are planned |
 | [LQ.AI project](https://github.com/LegalQuants/lq-ai) | Explore the software and development activity |
 | [Contribution guide](https://github.com/LegalQuants/lq-ai/blob/main/CONTRIBUTING.md) and [project issues](https://github.com/LegalQuants/lq-ai/issues) | Find ways to contribute, offer feedback, and raise ideas |
 | **LQ-AI documentation — forthcoming.** | The official documentation-site URL will be added once verified at launch; link owner remains unassigned for review in [issue #3](https://github.com/LegalQuants/lq-ai-community/issues/3) |
 | [LegalQuants](https://www.legalquants.com/) | **Who we are:** learn about the broader community and its activities |
+
+## Community Report videos
+
+We’ll wrap up 2026 with a year-in-review video, then publish a short update
+[each quarter](meetings/2026-11-15-weekly/notes.md#decisions-and-agreed-follow-ups).
+Each video will draw on the [approved meeting notes](meetings/) to recap committee
+discussions and highlight what contributors built and released in
+[LQ.AI](https://github.com/LegalQuants/lq-ai).
+
+The proposed 2027 release dates fall on the second Friday of each month suggested in
+[issue #11](https://github.com/LegalQuants/lq-ai-community/issues/11).
+
+| Video | Proposed release date |
+|---|---|
+| Q1 | February 12, 2027 |
+| Q2 | May 14, 2027 |
+| Q3 | August 13, 2027 |
+| Q4 | November 12, 2027 |
 
 ## What lives here and where related work lives
 
