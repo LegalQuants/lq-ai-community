@@ -132,3 +132,13 @@ The prior public-posting rule applies under the [transition clarification](../RE
 - **Status:** Approved for publication. The public objection window runs for seven days after merge.
 
 These notes summarize the Zoom transcript. Statements about the interface, agent harness, add-in and third-party products reflect participants’ reports and demonstrations and were not independently verified. Corrections after publication are added as dated entries.
+
+## ADR 0047 correction
+
+**Correction (2026-12-24):** At its December 13, 2026 meeting, the committee accepted [ADR 0047 — Agent files in chat](https://github.com/LegalQuants/lq-ai/pull/876) by agreement, without a formal vote. Enhance was the only matter put to a formal vote.
+
+This corrects the statements in “Key Outcomes” and “Agent files in chat” that the committee deferred approval to GitHub, and the statement following “Word add-in direction” that the committee accepted no ADR at the meeting.
+
+For action item D13-06, the remaining task was to bring ADR 0047 to the GitHub review group. The reference to “formal approval” was incorrect. The committee had already accepted the ADR.
+
+See the [corresponding decision-log correction](../../decisions/README.md#adr-0047-correction).
