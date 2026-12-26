@@ -58,11 +58,10 @@ and [ADR 0022](https://github.com/LegalQuants/lq-ai/blob/main/docs/adr/0022-comm
    checklist below; attendee-list confirmation remains a separate requirement.
    Include the corresponding decision-log rows. Record GitHub publication separately
    when the PR merges. Publication does not restart the seven-day window.
-5. **Preserve later corrections.** Raise an issue or follow-up PR. Published minutes are
-   append-only: add dated `Correction (YYYY-MM-DD):` entries rather than silent edits.
-   Material changes to recorded decisions, attendee identification, or publishable
-   content require internal recirculation and a fresh seven-day window before publishing
-   the correction. Typographical corrections do not restart the window.
+
+Before first publication, recirculate material changes to recorded decisions,
+attendee identification or publishable content for a fresh seven-day review.
+Typographical fixes that leave the meaning unchanged do not restart review.
 
 The public record must separately identify internal circulation, objection deadline,
 approval date and basis, and GitHub publication. Do not publish internal review links or
@@ -71,12 +70,44 @@ missing evidence of completed review or approval must be resolved before publica
 In a publication PR only, the GitHub publication field may read `Pending merge`; replace
 it with the actual merge date after publication without guessing a date in advance.
 
+## Corrections to published records
+
+Open an issue or follow-up PR. Append a dated `Correction (YYYY-MM-DD):` entry,
+preserve the original minutes and review history, and cross-link the corresponding
+decision-log correction when applicable. Typographical fixes that leave the
+meaning unchanged need no new review period. A correction may document a decision
+already made. New decisions and governance amendments follow their own procedures.
+
+For a material correction, including a change to a recorded decision, attendee
+identification or publishable content, circulate the exact text internally to
+every committee member, including those absent from the call. Give the date,
+time and time zone of circulation and a deadline seven calendar days later.
+
+| Approval route | When review can finish |
+|---|---|
+| Seven-day review | After the deadline, the person or body recording approval confirms that no objections were raised or that all objections were resolved. |
+| [Early approval](#when-early-approval-takes-effect) | More than half of all committee members at circulation expressly approve the same text and no objection remains unresolved. |
+
+For early approval, count each member once. A committee of six requires four
+approvals even if only four members attended. Silence and abstentions do not
+count toward the majority. If membership cannot be verified, use the seven-day
+review.
+
+Resolve any objection received before publication, even after early approval.
+If the text changes materially, circulate it again with a new deadline and
+obtain fresh approval. Keep the publication and attendee checks below.
+
+Record the correction's circulation, deadline, approval date, basis and confirming
+person or body separately from the original review. For early approval, give the
+number approving and total membership. Keep private exchanges out of the record.
+Record publication after merge.
+
 ## Transition clarification (2026-10-13)
 
 **Proposed effective-date rule for review:** no calendar effective date was specified.
 Apply the new process to records first circulated internally on or after both coordinated
-PRs (this repository and [lq-ai #721](https://github.com/LegalQuants/lq-ai/pull/721))
-have merged. Until
+PRs ([community #5](https://github.com/LegalQuants/lq-ai-community/pull/5) and
+[lq-ai #721](https://github.com/LegalQuants/lq-ai/pull/721)) have merged. Until
 then, and for records already in review at that point, retain the previous public-posting
 rule. Record the actual effective date here in a dated follow-up once both merges occur.
 The documentation-site launch-link owner remains unassigned for review in issue #3.
@@ -93,6 +124,14 @@ Do not backfill historical internal circulation, review, or approval dates witho
 confirmation. Add verified information as dated clarifications; preserve the original
 entries and link any corresponding decision-log correction. Older references to public
 posting describe the process used for those records and are not the prospective rule.
+
+## When early approval takes effect
+
+The committee must approve the early approval rule separately from issue #3.
+Use it only for corrections first circulated after that approval and after both
+repositories merge the matching correction rules. This includes new corrections
+to older minutes. Corrections already in review keep their existing process.
+The original record's objection window remains unchanged.
 
 ## Historical backlog
 
@@ -115,7 +154,10 @@ by participants; do not reconstruct them from memory.
       same PR.
 - [ ] Public discussion and action ownership anonymized; internal notes and private review
       exchanges excluded.
-- [ ] Applicable review window completed, objections resolved, and approval date and basis
-      recorded; any material changes recirculated for a fresh seven-day window.
+- [ ] The applicable review is complete and all objections are resolved. Material
+      revisions were recirculated for fresh approval.
+- [ ] For a material correction, the record identifies the approval route and date.
+      Any early approval meets the effective-date rule and shows approvals out of
+      the full membership.
 - [ ] Internal circulation, objection deadline, approval, and GitHub publication recorded
       separately under the applicable process; no historical dates inferred.

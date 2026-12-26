@@ -48,9 +48,25 @@
      deadline. Record approval after the window closes and any objections are resolved.
      Set Status to Approved for publication only after that review; then Published after
      merge, replacing Pending merge with the actual publication date.
-     Material changes to decisions, attendee identification, or publishable content require
-     recirculation and a fresh seven-day window. Typographical corrections do not.
-     Publication does not restart the window. Add later corrections as dated entries and
-     preserve original circulation/approval history when recording a correction's review.
+     Before first publication, material changes to decisions, attendee identification
+     or publishable content require recirculation and a fresh seven-day review.
+     Typographical fixes that preserve meaning do not restart review.
+     Publication does not restart the window.
      Do not include private review links/exchanges. Unknown facts: Not recorded in source
      notes. Missing evidence of completed review/approval blocks publication. -->
+
+<!-- For a published record, preserve the original review block. Append a dated
+     correction and cross-link any decision-log change. See ../README.md for
+     eligibility and timing. Circulate each material correction to all members.
+     Use the block below only for a material correction. Resolve all objections
+     before publication and restart review after any material revision.
+
+**Correction (YYYY-MM-DD):** [What changed and why]
+
+- **Correction circulated:** YYYY-MM-DD, HH:MM (time zone)
+- **Seven-day deadline:** YYYY-MM-DD, HH:MM (same time zone)
+- **Correction approved:** YYYY-MM-DD by CONFIRMING PERSON OR BODY
+- **Basis:** Seven-day review or early approval by X of Y committee members
+- **Objections:** None raised or all resolved
+- **Correction published:** Pending merge
+-->

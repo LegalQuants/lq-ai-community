@@ -85,10 +85,16 @@ objections by the deadline, approval is recorded through the no-objection proces
 outstanding objections must be resolved before publication.
 
 Joel Kaufmann publishes the approved public version to GitHub after review is complete,
-as time permits. Publication does not restart the seven-day window. Material changes to
-recorded decisions, attendee identification, or publishable content require recirculation
-and a fresh seven-day window; typographical corrections do not. Later corrections use
-issues or follow-up PRs and dated entries to preserve the historical record.
+as time permits. Publication does not restart the seven-day window. Material changes
+before first publication require recirculation and a fresh seven-day review.
+
+For [corrections to published records](meetings/README.md#corrections-to-published-records),
+preserve the original minutes and append a dated correction. Circulate material
+corrections to the full committee for seven calendar days. Once the
+[early approval rule takes effect](meetings/README.md#when-early-approval-takes-effect),
+review may finish sooner if more than half of all committee members expressly approve
+the same text. Resolve all objections before publication. Typographical fixes that
+leave the meaning unchanged need no new review period.
 
 See [the review and publication process](meetings/README.md#review-and-publication-process)
 for the separate circulation, deadline, approval, and publication fields, and the
