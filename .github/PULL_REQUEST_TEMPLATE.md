@@ -17,14 +17,19 @@
 
 ## Review, approval, and publication
 
-For meeting records, use the [applicable process and transition rule](../meetings/README.md).
+For meeting records, use the [applicable process and transition rule](https://github.com/LegalQuants/lq-ai-community/blob/main/meetings/README.md).
 For governance/documentation-only PRs, mark meeting-specific checklist items not applicable.
 
 - [ ] Internal circulation, objection deadline, and approval date/basis are separately recorded
-- [ ] Applicable seven-day review is complete and objections resolved before publication
-- [ ] Material changes were recirculated for a fresh seven-day review; typo fixes need no restart
+- [ ] The applicable review is complete and all objections are resolved before publication
+- [ ] Material revisions were recirculated for fresh approval. Typographical fixes that
+      preserve meaning need no restart.
+- [ ] For a [material correction to a published record](https://github.com/LegalQuants/lq-ai-community/blob/main/meetings/README.md#corrections-to-published-records),
+      the exact text went to all members. Record seven-day review or eligible early
+      approval, including the number approving and total membership for early approval.
 - [ ] Public discussion and action ownership are anonymized; private review exchanges are excluded
 - [ ] GitHub publication is recorded separately after merge; prospective publication does not restart review
 
 Previously published records and records already in review at transition retain the prior
 public-posting rule. Preserve historical entries and add dated corrections.
+Check eligibility for early approval using the correction's own first circulation date.
